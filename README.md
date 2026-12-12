@@ -5,7 +5,9 @@
 
 ### ▶ 바로 그리기
 
-## **[https://p203030.github.io/Daily-Sketchbook/](https://p203030.github.io/Daily-Sketchbook/)**
+> **[p203030.github.io/Daily-Sketchbook](https://p203030.github.io/Daily-Sketchbook/)**
+>
+> 설치 없이, 로그인 없이, 광고 없이 — Safari에서 위 주소를 열면 바로 시작합니다.
 
 > 📱 **iPhone · iPad Safari에서 앱처럼 쓰기**
 > 1. Safari로 위 주소를 엽니다.
